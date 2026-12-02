@@ -37,16 +37,16 @@ https://github.com/therealjordansmith/cmsc115-unit8lab1
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+- testSumEvenNumbers, testOddNumbers, and testEmpty all failed with ArrayIndexOutOfBounsue inephe co
 
 ## What was the issue in the code?
--
+- The loop used i <= values.length, which reads one element beyond the array. The initial sum of 1 also made every total too large.
 
 ## What change did you make to fix it?
--
+- Initialize sum to 0 and loop while i < values.length. Add a value only when its remainder after division by 2 is zero.
 
 ## How did the tests help guide your fix?
--
+- Mixed values check the total, odd values check that nothing is added, and the empty array checks that the loop can execute zero times. All three tests pass after the fix.
 
 ---
 
