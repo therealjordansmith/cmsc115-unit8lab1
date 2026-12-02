@@ -53,16 +53,16 @@ https://github.com/therealjordansmith/cmsc115-unit8lab1
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+- testSumRangeReverseOrder failed. The normal-order and single-value cases passed.
 
 ## What was the issue in the code?
--
+- When start was greater than end, the loop never ran and returned 0.
 
 ## What change did you make to fix it?
--
+- Swap start and end when start is larger, then keep the inclusive loop.
 
 ## How did the tests help guide your fix?
--
+- The reversed range (5, 1) must total 15. The other tests confirm that (1, 3) totals 6 and (7, 7) totals 7.
 
 ---
 
