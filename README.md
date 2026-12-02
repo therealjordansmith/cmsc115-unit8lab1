@@ -1,36 +1,36 @@
 # Lab Reflection: Unit 8 Lab 1 - Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Jordan Smith
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
+https://github.com/therealjordansmith/cmsc115-unit8lab1
 
 ---
 
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
--
+- The unchanged Java starter, three JUnit test classes, Maven configuration, reflection templates, and .gitignore.
 
 ## What was the purpose of this commit?
--
+- To preserve a baseline before debugging so each later fix can be compared with the original.
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+- testGrades and testEdges both failed.
 
 ## What was the issue in the code?
--
+- The Meets and Exceeds labels were reversed, and strict comparisons excluded scores of exactly 90 and 80.
 
 ## What change did you make to fix it?
--
+- Scores of at least 90 return Exceeds. Otherwise, scores of at least 80 return Meets; lower scores return Does Not Meet.
 
 ## How did the tests help guide your fix?
--
+- The normal examples exposed the reversed labels, and the edge tests showed that both thresholds must be inclusive.
 
 ---
 
